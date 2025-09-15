@@ -1,0 +1,81 @@
+
+h1 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 4em;
+    margin-top: 1em;
+    color: #748DAE;
+}
+
+h2 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    margin-bottom: 1.2em;
+    color: #748DAE;
+}
+
+form {
+    background-color:#FFEAEA;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.card {
+    background-color:#FFEAEA;
+}
+
+.card-body form{
+    background-color:#9ECAD6;
+}
+
+label {
+    font-family: Georgia, 'Times New Roman', serif;
+    padding: 0.5em;
+    font-size: 1.2em;
+    color: #304a8d;
+}
+
+h5 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #748DAE;
+}
+
+h6 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #748DAE;
+}
+
+p {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #748DAE;
+}
+
+.btn-primary {
+    background-color:#9ECAD6;
+    border-color:#9ECAD6;
+}
+
+.btn-primary:hover {
+    background-color:#F5CBCB;
+    border-color:#F5CBCB;
+}
+
+.btn-success {
+    background-color:#F5CBCB;
+    border-color:#F5CBCB;
+}
+
+.btn-success:hover {
+    background-color:#FFEAEA;
+    border-color:#FFEAEA;
+}
+
+.btn-danger {
+    background-color:#748DAE;
+    border-color:#748DAE;
+}
+
+.btn-danger:hover {
+    background-color:#FFEAEA;
+    border-color:#FFEAEA;
+}
