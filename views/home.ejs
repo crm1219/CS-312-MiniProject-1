@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mini-Project 1</title>
+    <title>Mini-Project 3</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="main.css">
 </head>
@@ -29,6 +29,9 @@
             </div>
         </form>
     </div>
+    <% if (locals.errorMessage) { %>
+        <p><%=errorMessage%></p>
+    <% } %>
     <% if (locals.blogPostList) { %>
         <div class="container text-center">
             <div class="m-3 row">
@@ -43,11 +46,11 @@
                         </div>
                         <div class="card-body">
                             <form action="\edit" method="POST">
-                                <input hidden name="edit" value="<%=blogPostList.indexOf(post)%>">
+                                <input hidden name="edit" value="<%=post.postID%>">
                                 <button class="btn btn-success mb-2" type="edit"><label>Edit</label></button>
                             </form>
                             <form action="\delete" method="POST">
-                                <input hidden name="delete" value="<%=blogPostList.indexOf(post)%>">
+                                <input hidden name="delete" value="<%=post.postID%>">
                                 <button class="btn btn-danger" type="delete"><label>Delete</label></button>
                             </form>
                         </div>
